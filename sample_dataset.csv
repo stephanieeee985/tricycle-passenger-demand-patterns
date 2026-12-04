@@ -1,0 +1,5 @@
+Observation ID,Date of Observation,Selected Area,Time Period,Observation Interval,Passenger Count,Number of Tricycle Trips
+OBS-001,2026-10-01,Poblacion,Morning,30 minutes,18,7
+OBS-002,2026-10-01,San Andres,Afternoon,30 minutes,12,5
+OBS-003,2026-10-02,Consuelo,Evening,1 hour,8,4
+OBS-004,2026-10-02,Libertad,Morning,15 minutes,6,3
